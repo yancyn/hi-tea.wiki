@@ -1,0 +1,1 @@
+![manual](https://raw.githubusercontent.com/yancyn/hi-tea/master/doc/manual.png)
